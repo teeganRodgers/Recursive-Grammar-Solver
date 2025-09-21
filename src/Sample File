@@ -1,0 +1,8 @@
+<sentence>::=<noun_phrase> <verb_phrase>
+<noun_phrase>::=<proper_noun>|<determiner> <adjective> <noun>
+<verb_phrase>::=<verb>|<verb> <noun_phrase>
+<proper_noun>::=Teegan|Austin|Texas
+<determiner>::=the|a
+<adjective>::=big|small|blue|happy|fast
+<noun>::=boy|girl|dog|car|computer
+<verb>::=runs|jumps|codes|eats|sleeps
